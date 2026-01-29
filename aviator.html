@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aviator Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body{
+      margin:0;
+      background:#020617;
+      color:white;
+      font-family:Arial;
+      text-align:center;
+    }
+    h1{
+      padding:15px;
+      background:#0f172a;
+      margin:0;
+    }
+    #mult{
+      font-size:40px;
+      margin-top:40px;
+    }
+    button{
+      padding:14px 30px;
+      font-size:18px;
+      border:none;
+      border-radius:10px;
+      background:#22c55e;
+      margin-top:30px;
+    }
+    #status{
+      margin-top:20px;
+      font-size:18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>✈️ Aviator (Live Demo)</h1>
+
+<div id="mult">1.00x</div>
+<div id="status">Waiting…</div>
+
+<button onclick="startGame()">START ROUND</button>
+
+<script>
+let timer;
+function startGame(){
+  let m = 1.00;
+  let crash = (Math.random()*5 + 1).toFixed(2);
+  document.getElementById("status").innerText = "Flying…";
+  clearInterval(timer);
+  timer = setInterval(()=>{
+    m += 0.05;
+    document.getElementById("mult").innerText = m.toFixed(2) + "x";
+    if(m >= crash){
+      clearInterval(timer);
+      document.getElementById("status").innerText =
+        "Crashed at " + crash + "x (Demo)";
+    }
+  },100);
+}
+</script>
+
+</body>
+</html>
