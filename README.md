@@ -54,5 +54,7 @@ My first gaming website
   <button onclick="alert('Game coming soon')">Play</button>
 </div>
 
-</body>
-</html>
+<h2>Game 1</h2>
+<button>Play</button>
+<h2>Game 1</h2>
+<button onclick="window.location.href='entry.html'">Play</button> 
