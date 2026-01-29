@@ -11,24 +11,19 @@
       color:white;
       text-align:center;
     }
-    h1{
-      background:#0f172a;
-      margin:0;
-      padding:20px;
-    }
     .card{
-      background:#1e293b;
-      margin:20px;
+      background:#111827;
+      margin:15px;
       padding:20px;
-      border-radius:12px;
+      border-radius:10px;
     }
     button{
-      padding:12px 25px;
-      font-size:18px;
-      border:none;
-      border-radius:10px;
       background:#22c55e;
-      margin-top:10px;
+      border:none;
+      padding:12px 20px;
+      font-size:16px;
+      border-radius:8px;
+      cursor:pointer;
     }
   </style>
 </head>
@@ -38,18 +33,18 @@
 <h1>🎮 Rahul Game Zone</h1>
 
 <div class="card">
-  <h2>Game 1 – Aviator</h2>
-  <button onclick="window.location.href='entry.html'">Play</button>
+  <h2>Game 1</h2>
+  <button onclick="location.href='entry.html'">Play</button>
 </div>
 
 <div class="card">
   <h2>Game 2</h2>
-  <button onclick="alert('Coming soon')">Play</button>
+  <button onclick="alert('Game coming soon')">Play</button>
 </div>
 
 <div class="card">
   <h2>Game 3</h2>
-  <button onclick="alert('Coming soon')">Play</button>
+  <button onclick="alert('Game coming soon')">Play</button>
 </div>
 
 </body>
